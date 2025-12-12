@@ -1,0 +1,41 @@
+{
+  "header": {
+    "html": "<header>\n  <div class=\"container header\">\n    <h1>DSI</h1>\n    <nav>\n      <ul>\n        <li>Inicio</li>\n        <li>Sobre mi</li>\n        <li>Estudios</li>\n        <li>Equipo</li>\n        <li>Contacto</li>\n        <li><img src=\"./src/assets/logotipo-circular-de-facebook.png\" alt=\"\" /></li>\n        <li><img src=\"./src/assets/instagram.png\" alt=\"\" /></li>\n        <button data-id=\"header\">Copiar Menu</button>\n      </ul>\n    </nav>\n    <img src=\"./src/assets/menu.svg\" class=\"menu\" alt=\"\" />\n  </div>\n</header>",
+    "css": "header {\n  width: 100%;\n  height: 100px;\n  box-shadow: 0px 3px 14px -1px rgba(0, 0, 0, 0.26);\n}\n\n.header {\n  align-items: center;\n}\n\n.contenedor {\n  gap: 2rem;\n  flex-wrap: wrap;\n}\n\n.container {\n  max-width: 1240px;\n  width: 100%;\n  margin: auto;\n  display: flex;\n  height: 100%;\n  justify-content: space-between;\n}\n\nheader .container nav {\n  display: flex;\n  align-items: center;\n  height: 100%;\n}\n\nheader nav ul {\n  display: flex;\n  align-items: center;\n  gap: 2rem;\n}\n\nheader .container ul li {\n  cursor: pointer;\n  font-weight: 600;\n}\n\nheader nav ul li img {\n  width: 20px;\n  height: 20px;\n}\n\nheader .container nav ul button {\n  padding: 1rem;\n  border-radius: 5px;\n  border: 0;\n  box-shadow: 0px 3px 10px -1px rgba(0, 0, 0, 0.26);\n  font-size: 13px;\n  font-weight: 600;\n  letter-spacing: 0px;\n  cursor: pointer;\n  transition: all 300ms ease-in-out;\n}\n\nheader .container nav ul button:hover {\n  letter-spacing: 2px;\n}\n\nheader .container .menu {\n  width: 30px;\n  height: 30px;\n  display: none;\n}"
+  },
+  "boton1": {
+    "html": "<button class=\"btn\"><span>Click Me</span></button>",
+    "css": ".btn {\n  padding: 12px 30px;\n  font-size: 16px;\n  color: #333;\n  background-color: #fff;\n  border: 2px solid #333;\n  border-radius: 6px;\n  cursor: pointer;\n  position: relative;\n  overflow: hidden;\n  transition: all 0.3s ease;\n}\n\n.btn::before {\n  content: \"\";\n  position: absolute;\n  top: 0;\n  left: -100%;\n  width: 100%;\n  height: 100%;\n  background-color: #333;\n  transition: all 0.3s ease;\n  z-index: 0;\n}\n\n.btn:hover::before {\n  left: 0;\n}\n\n.btn span {\n  position: relative;\n  z-index: 1;\n  transition: color 0.3s ease;\n}\n\n.btn:hover span {\n  color: #fff;\n}"
+  },
+
+  "boton2": {
+    "html": "<button class=\"btn-underline\">Click Aquí</button>",
+    "css": ".btn-underline {\n  margin-top: 2rem;\n  font-size: 18px;\n  padding: 10px 0;\n  background: none;\n  color: #222;\n  border: none;\n  cursor: pointer;\n  position: relative;\n  font-weight: 500;\n  letter-spacing: 0.5px;\n}\n\n.btn-underline::after {\n  content: \"\";\n  position: absolute;\n  left: 0;\n  bottom: 0;\n  height: 2px;\n  width: 0%;\n  background-color: #222;\n  transition: width 0.3s ease;\n}\n\n.btn-underline:hover::after {\n  width: 100%;\n}\n\n.btn-underline:hover {\n  color: #000;\n}"
+  },
+
+  "card1": {
+    "html": "<div class=\"card card-1\">\n  <img src=\"https://via.placeholder.com/300x180\" alt=\"Imagen\" />\n  <h3>Título de la tarjeta</h3>\n  <p>Descripción corta del contenido de la tarjeta.</p>\n</div>",
+    "css": ".card {\n  width: 300px;\n  padding: 15px;\n  background: #fff;\n  border-radius: 12px;\n  box-shadow: 0 3px 10px rgba(0,0,0,0.1);\n  transition: transform .3s ease, box-shadow .3s ease;\n  cursor: pointer;\n}\n\n.card img {\n  width: 100%;\n  border-radius: 10px;\n  margin-bottom: 10px;\n}\n\n.card:hover {\n  transform: translateY(-6px);\n  box-shadow: 0 10px 25px rgba(0,0,0,0.18);\n}"
+  },
+  "card2": {
+    "html": "<div class=\"card-border\">\n <img src=\"https://via.placeholder.com/300x180\" alt=\"Imagen\" />\n  <h3>Título elegante</h3>\n  <p>Una tarjeta minimalista con borde animado.</p>\n</div>",
+    "css": ".card-border {\n  width: 300px;\n  padding: 20px;\n  background: #fff;\n  border-radius: 12px;\n  position: relative;\n  overflow: hidden;\n  transition: color .3s ease;\n  cursor: pointer;\n}\n\n.card-border::before {\n  content: \"\";\n  position: absolute;\n  inset: 0;\n  border: 2px solid #333;\n  border-radius: 12px;\n  transform: scale(0);\n  transition: transform .3s ease;\n}\n\n.card-border:hover::before {\n  transform: scale(1);\n}\n\n.card-border h3 {\n  margin-bottom: 8px;\n}"
+  },
+  "input1": {
+    "html": "<div class=\"input-group\">\n  <input type=\"text\" required>\n  <label>Nombre</label>\n</div>",
+    "css": ".input-group {\n  position: relative;\n  margin-bottom: 20px;\n  width: 280px;\n}\n\n.input-group input {\n  width: 100%;\n  padding: 10px 0;\n  border: none;\n  border-bottom: 2px solid #ccc;\n  outline: none;\n  background: none;\n  font-size: 16px;\n  transition: border-color .3s ease;\n}\n\n.input-group input:focus {\n  border-color: #333;\n}\n\n.input-group label {\n  position: absolute;\n  left: 0;\n  top: 10px;\n  transition: .3s;\n  color: #777;\n}\n\n.input-group input:focus + label,\n.input-group input:valid + label {\n  top: -12px;\n  font-size: 12px;\n  color: #333;\n}"
+  },
+
+  "select1": {
+    "html": "<div class=\"select-group\">\n  <select required>\n    <option value=\"\" disabled selected>Seleccione una opción</option>\n    <option>Opción 1</option>\n    <option>Opción 2</option>\n    <option>Opción 3</option>\n  </select>\n</div>",
+    "css": ".select-group select {\n  width: 280px;\n  padding: 12px;\n  border: 2px solid #ccc;\n  border-radius: 8px;\n  background: white;\n  font-size: 15px;\n  cursor: pointer;\n  transition: border-color .3s ease;\n}\n\n.select-group select:focus {\n  border-color: #333;\n}"
+  },
+  "checkbox1": {
+    "html": "<label class=\"checkbox\">\n  <input type=\"checkbox\">\n  <span class=\"checkmark\"></span>\n  Acepto términos\n</label>",
+    "css": ".checkbox {\n  display: flex;\n  align-items: center;\n  gap: 8px;\n  cursor: pointer;\n  font-size: 16px;\n}\n\n.checkbox input {\n  display: none;\n}\n\n.checkmark {\n  width: 20px;\n  height: 20px;\n  border: 2px solid #333;\n  border-radius: 4px;\n  position: relative;\n  transition: background .3s ease;\n}\n\n.checkbox input:checked + .checkmark {\n  background: #333;\n}\n\n.checkmark::after {\n  content: \"\";\n  position: absolute;\n  top: 4px;\n  left: 6px;\n  width: 6px;\n  height: 12px;\n  border: solid #fff;\n  border-width: 0 2px 2px 0;\n  opacity: 0;\n  transform: rotate(45deg) scale(0);\n  transition: .3s;\n}\n\n.checkbox input:checked + .checkmark::after {\n  opacity: 1;\n  transform: rotate(45deg) scale(1);\n}"
+  },
+  "modal1": {
+    "html": "<button class=\"open-modal\">Abrir Modal</button>\n\n<div class=\"modal-overlay\" id=\"modal\">\n  <div class=\"modal-content\">\n    <h2>Título del Modal</h2>\n    <p>Este es un modal minimalista con animación suave.</p>\n    <button class=\"close-modal\">Cerrar</button>\n  </div>\n</div>",
+    "css": ".modal-overlay {\n  position: fixed;\n  inset: 0;\n  background: rgba(0,0,0,0.5);\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  opacity: 0;\n  pointer-events: none;\n  transition: opacity .3s ease;\n}\n\n.modal-overlay.active {\n  opacity: 1;\n  pointer-events: all;\n}\n\n.modal-content {\n  background: #fff;\n  width: 350px;\n  padding: 20px;\n  border-radius: 12px;\n  text-align: center;\n  transform: scale(0.8);\n  transition: transform .3s ease;\n}\n\n.modal-overlay.active .modal-content {\n  transform: scale(1);\n}\n\n.close-modal,\n.open-modal {\n  padding: 10px 18px;\n  border: none;\n  background: #333;\n  color: #fff;\n  border-radius: 8px;\n  cursor: pointer;\n  transition: background .3s;\n}\n\n.close-modal:hover,\n.open-modal:hover {\n  background: #000;\n}"
+  }
+}
